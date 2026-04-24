@@ -1,0 +1,46 @@
+/* Финальный style.css для всех страниц */
+
+body {
+    /* Твой основной шрифт */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    background-color: #f4f6f0;
+    color: #333;
+}
+
+h1, h2, h3, .navbar-brand {
+    /* Твой шрифт для заголовков */
+    font-family: 'Georgia', serif !important;
+    color: #2c3e50 !important;
+}
+
+.monospace-text, address, time {
+    /* Технический шрифт */
+    font-family: 'Courier New', monospace !important;
+}
+
+/* Эффект для карточек (чтобы «оживали» при наведении) */
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Стилизация ссылок */
+a {
+    color: #bc6c25;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #606c38;
+}
+
+/* Цвет текста в футере */
+footer address {
+    color: #ffffff !important;
+}
+
+/* Специальный класс для ссылок в футере (например, на Marwin) */
+.text-warning {
+    color: #bc6c25 !important;
+}

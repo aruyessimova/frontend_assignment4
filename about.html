@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>О нас — BookReviews</title>
+    
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand text-warning" href="index.html">BookReviews</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContentAbout">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navContentAbout">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" href="reviews.html">Обзоры</a></li>
+            <li class="nav-item"><a class="nav-link active" href="about.html">О нас</a></li>
+          </ul>
+          <button class="btn btn-outline-warning btn-sm ms-lg-3" onclick="changeBg()">Сменить тему</button>
+        </div>
+      </div>
+    </nav>
+
+   <main class="container mt-5">
+        <div class="text-center mb-5">
+            <h1 class="display-5 border-bottom pb-3 d-inline-block">Знакомьтесь с командой</h1>
+            <p class="lead mt-3 text-muted">Студентки Digital Journalism в AITU. Создаем контент и код.</p>
+        </div>
+
+        <div class="row g-4 mb-5">
+            <div class="col-12 col-md-6">
+                <div class="card h-100 border-success shadow text-center p-4 profile-card">
+                    <img src="photo1.JPG" alt="Алтынай" class="rounded-circle mx-auto mb-3" style="width: 140px; height: 140px; object-fit: cover; border: 4px solid #bc6c25;">
+                    <h3 class="h4 card-title text-success">Алтынай</h3>
+                    <p class="card-text text-muted small">Специалист по контенту</p>
+                    <hr>
+                    <div class="card-text text-start mb-4">
+                        <p>Привет! Моя страсть — это литература и её влияние на современную культуру.</p>
+                    </div>
+                    <button class="btn btn-primary w-100 mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#contactAltynai">Написать мне</button>
+                    <div class="collapse" id="contactAltynai">
+                        <div class="card card-body border-0 bg-light mt-2 text-start">
+                            <p class="mb-1"><strong>Instagram:</strong> @altushee__</p>
+                            <p class="mb-0"><strong>WhatsApp:</strong> +7 (747) 569-28-51</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <div class="card h-100 border-success shadow text-center p-4 profile-card">
+                    <img src="photo2.jpg" alt="Аружан" class="rounded-circle mx-auto mb-3" style="width: 140px; height: 140px; object-fit: cover; border: 4px solid #bc6c25;">
+                    <h3 class="h4 card-title text-success">Аружан</h3>
+                    <p class="card-text text-muted small">Технический директор</p>
+                    <hr>
+                    <div class="card-text text-start mb-4">
+                        <p>Я объединяю магию слова с современными цифровыми технологиями.</p>
+                    </div>
+                    <button class="btn btn-primary w-100 mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#contactAruzhan">Написать мне</button>
+                    <div class="collapse" id="contactAruzhan">
+                        <div class="card card-body border-0 bg-light mt-2 text-start">
+                            <p class="mb-1"><strong>Instagram:</strong> @revedelllune</p>
+                            <p class="mb-0"><strong>WhatsApp:</strong> +7 (747) 121-50-95</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8">
+                <div class="card shadow border-warning p-4 bg-white text-center">
+                    <h3 class="h4 text-warning">🎮 Бонус: Игра "Угадай число"</h3>
+                    <p class="text-muted small">Мы загадали число от 1 до 100. Сможешь угадать его?</p>
+                    
+                    <div class="input-group mb-3 w-75 mx-auto">
+                        <input type="number" id="guess-input" class="form-control" placeholder="Число...">
+                        <button class="btn btn-warning" onclick="guessNumber()">Угадать</button>
+                    </div>
+                    
+                    <p id="guess-message" class="fw-bold"></p>
+                    <p id="guess-attempts" class="small text-muted"></p>
+                    <button class="btn btn-sm btn-link" onclick="resetGame()">Начать заново</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-5 mt-5">
+        <div class="container">
+            <p>&copy; 2026. Разработано командой: <strong>Алтынай и Аружан</strong></p>
+            <address class="monospace-text m-0 text-white">г. Астана, ул. Мангилик ел, EXPO, AITU</address> 
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
